@@ -5,7 +5,7 @@ Langusta3-web news straight from authors.
 Take a look in the user’s guide to learn how to best utilize langusta3-web's tool in order to find out what you are looking for.
 
 ## [Developer guide](https://github.com/m-barnas/langusta3-web/wiki/For-developers)
-Interested in contibuting to langusta3-web? Check out this section.
+Interested in contributing to langusta3-web? Check out this section.
 
 ## [Authors](https://github.com/m-barnas/langusta3-web/wiki/About-authors)
 Find out more about authors of the application.
