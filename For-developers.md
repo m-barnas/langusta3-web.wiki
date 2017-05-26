@@ -13,6 +13,6 @@ CREATE TABLE word (
   grammatical_case TEXT
 );
 
-- Imports data from path_to_data.csv into word table:
+- Imports data from **path_to_data.csv** into the **word** table:
 
 COPY word(infinitive, pattern, declined_value, word_class, grammatical_gender, number, grammatical_case) FROM 'path_to_data.csv' delimiter '#' csv NULL AS 'NULL_VALUE';
