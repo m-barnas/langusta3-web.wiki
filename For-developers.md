@@ -1,4 +1,4 @@
-To make the application work, you need to have your **datasource** configured. 
+To make the application work, you need to have a database filled with our morphological data and have your **datasource** configured. 
 
 If you do not feel good in this area, follow provided steps and you will be able to use, without any change, configuration file included in the application. Otherwise, do it on your own, all data is provided in [k1.csv](https://raw.githubusercontent.com/m-barnas/langusta3-web/master/persistence/src/main/resources/cz/fi/muni/PB138/dictionary/generated/k1.csv).
 
