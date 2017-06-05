@@ -68,12 +68,12 @@ After cloning langunsta3-web from git run from command line (alternatively you c
 After successfull build of application and successfull start of tomcat you can check if application is running typing **http://localhost:8080/PB138** in browser. Now you should see simple page with text **Langusta3**.
 
 
-#### Rest Api for pattern
+## Rest Api for pattern
 
 For testing you can use some Rest tool like Postman.
 Rest is accessible through http://localhost:8080/PB138/langusta3/
 
-## Find pattern by name
+#### Find pattern by name
 
 Link: **http://localhost:8080/PB138/langusta3/pattern/{id-of-pattern}**
 Method: **GET**
@@ -804,7 +804,12 @@ One form where base is base of word which we use for given form. It matches key 
 
 List of allPossibleBasechanges. It has significance for form list. 
 
+#### Find all patterns
 
+Link: **http://localhost:8080/PB138/langusta3/pattern/findall**
+Method: **GET**
+
+List of all patterns. Format of pattern is specified above.
 
 
 
