@@ -91,19 +91,19 @@ For example **http://localhost:8080/PB138/langusta3/pattern/tetanus** return:
   "conditionLists": [  
     { 
       "conditionString": "t + y + f + u + s",
-      "basechanges": {  
-        "2": [  
-          {  
-            "no": 2,  <br />
-            "operationType": "Chop",  <br />
-            "value": null,  <br />
-            "charno": null  <br />
-          },  <br />
-          {  <br />
-            "no": 2,  <br />
-            "operationType": "Chop",  <br />
-            "value": null,  <br />
-            "charno": null  <br />
+      "basechanges": {
+        "2": [
+          {
+            "no": 2,
+            "operationType": "Chop",
+            "value": null,
+            "charno": null
+          },
+          {
+            "no": 2,
+            "operationType": "Chop",
+            "value": null,
+            "charno": null
           }
         ]
       },
