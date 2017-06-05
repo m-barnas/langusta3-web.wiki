@@ -56,3 +56,6 @@ CREATE TABLE word (
 - Imports data from **path_to_k1.csv** into the **word** table:
 
 COPY word(infinitive, pattern, declined_value, word_class, grammatical_gender, number, grammatical_case) FROM 'path_to_k1.csv' delimiter '#' csv NULL AS 'NULL_VALUE';
+
+
+
