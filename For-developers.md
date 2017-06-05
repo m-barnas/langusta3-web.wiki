@@ -83,16 +83,17 @@ This return json object with information about pattern.
 For example **http://localhost:8080/PB138/langusta3/pattern/tetanus** return:
 
 
+    
 {  
-  "wordClass": "Noun", <br />
-  "id": "tetanus",  <br />
-  "parent": "tetanus",  <br />
-  "conditionLists": [  <br />
-    {  <br />
-      "conditionString": "t + y + f + u + s",  <br />
-      "basechanges": {  <br />
-        "2": [  <br />
-          {  <br />
+  "wordClass": "Noun", 
+  "id": "tetanus",  
+  "parent": "tetanus", 
+  "conditionLists": [  
+    { 
+      "conditionString": "t + y + f + u + s",
+      "basechanges": {  
+        "2": [  
+          {  
             "no": 2,  <br />
             "operationType": "Chop",  <br />
             "value": null,  <br />
@@ -561,7 +562,7 @@ List of conditions.
       },
       "lemma": true
     },
-
+    
 
 One condition. If end of word or the whole word is equal to given conditionString and lemma is true than word belongs to given pattern. If end of word or the whole word is equal to given conditionString and lemma is false than word can't belong to given pattern. Condition also contains map of basechanges. Key is number and value is list of basechanges. If word meets given condition than word base is changed by given basengenchanges. Condition can have more basechanges but also can have zero basechanges. If word have zero basechanges than base of word remains same.
 
