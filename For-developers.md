@@ -83,13 +83,13 @@ This return json object with information about pattern.
 For example **http://localhost:8080/PB138/langusta3/pattern/tetanus** return:
 
 
-{
+{  
   
   "wordClass": "Noun",
   "id": "tetanus",
   "parent": "tetanus",
+  
   "conditionLists": [
-
     {
       "conditionString": "t + y + f + u + s",
       "basechanges": {
