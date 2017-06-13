@@ -7,8 +7,5 @@ Take a look in the user’s guide to learn how to best utilize langusta3-web's t
 ## [Developer guide](https://github.com/m-barnas/langusta3-web/wiki/For-developers)
 Interested in contributing to langusta3-web? Check out this section.
 
-## [Authors](https://github.com/m-barnas/langusta3-web/wiki/About-authors)
-Find out more about authors of the application.
-
 
 
