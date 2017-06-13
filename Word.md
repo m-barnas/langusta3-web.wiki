@@ -1,0 +1,3 @@
+## REST API - Word
+
+lorem ipsum ...
