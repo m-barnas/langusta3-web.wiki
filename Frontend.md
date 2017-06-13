@@ -1,0 +1,3 @@
+## React configuration
+
+Lorem ipsum...
