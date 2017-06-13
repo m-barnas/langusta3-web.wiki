@@ -23,324 +23,246 @@ This return json object with information about pattern.
 For example **http://localhost:8080/PB138/langusta3/pattern/tetanus** return:
 
 ```    
-{  
-  "wordClass": "Noun", 
-  "id": "tetanus",  
-  "parent": "tetanus", 
-  "conditionLists": [  
-    { 
-      "conditionString": "t + y + f + u + s",
-      "basechanges": {
-        "2": [
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          },
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "t + y + f",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "t + e + t + a + n + u + s",
-      "basechanges": {
-        "2": [
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          },
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "t + e + t + a + n",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "d + e + t + r + i + t + u + s",
-      "basechanges": {
-        "2": [
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          },
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "d + e + t + r + i + t",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    }
-  ],
-  "formList": [
-    {
-      "base": 1,
-      "suffix": "",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Nominative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Nominative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "u",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Genitive"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "u",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Dative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Accusative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "us",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Accusative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "e",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Vocative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "u",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Locative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "em",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Singular",
-        "grammaticalCase": "Instrumental"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "y",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Nominative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "ů",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Genitive"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "ům",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Dative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "y",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Accusative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "y",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Vocative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "ech",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Locative"
-      }
-    },
-    {
-      "base": 2,
-      "suffix": "y",
-      "formInfo": {
-        "wordClass": "Noun",
-        "grammaticalGender": "MasculineInanimate",
-        "number": "Plural",
-        "grammaticalCase": "Instrumental"
-      }
-    }
-  ],
-  "allPossibleBasechanges": {
-    "1": [
-      {
-        "no": 1,
-        "operationType": "Append",
-        "value": "u",
-        "charno": null
-      },
-      {
-        "no": 1,
-        "operationType": "Append",
-        "value": "s",
-        "charno": null
-      }
+{
+    "wordClass": "Noun",
+    "id": "tetanus",
+    "parent": "tetanus",
+    "conditionLists": [
+        {
+            "conditionString": "t + y + f + u + s",
+            "basechanges": [
+                2
+            ],
+            "lemma": true
+        },
+        {
+            "conditionString": "t + y + f",
+            "basechanges": [
+                1
+            ],
+            "lemma": true
+        },
+        {
+            "conditionString": "t + e + t + a + n + u + s",
+            "basechanges": [
+                2
+            ],
+            "lemma": true
+        },
+        {
+            "conditionString": "t + e + t + a + n",
+            "basechanges": [
+                1
+            ],
+            "lemma": true
+        },
+        {
+            "conditionString": "d + e + t + r + i + t + u + s",
+            "basechanges": [
+                2
+            ],
+            "lemma": true
+        },
+        {
+            "conditionString": "d + e + t + r + i + t",
+            "basechanges": [
+                1
+            ],
+            "lemma": true
+        }
     ],
-    "2": [
-      {
-        "no": 2,
-        "operationType": "Chop",
-        "value": null,
-        "charno": null
-      },
-      {
-        "no": 2,
-        "operationType": "Chop",
-        "value": null,
-        "charno": null
-      }
-    ]
-  }
+    "formList": [
+        {
+            "base": 1,
+            "suffix": "",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Nominative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Nominative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "u",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Genitive"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "u",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Dative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Accusative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "us",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Accusative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "e",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Vocative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "u",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Locative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "em",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Singular",
+                "grammaticalCase": "Instrumental"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "y",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Nominative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "ů",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Genitive"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "ům",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Dative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "y",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Accusative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "y",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Vocative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "ech",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Locative"
+            }
+        },
+        {
+            "base": 2,
+            "suffix": "y",
+            "formInfo": {
+                "wordClass": "Noun",
+                "grammaticalGender": "MasculineInanimate",
+                "number": "Plural",
+                "grammaticalCase": "Instrumental"
+            }
+        }
+    ],
+    "allPossibleBasechanges": {
+        "1": [
+            {
+                "no": 1,
+                "operationType": "Append",
+                "value": "u",
+                "charno": null
+            },
+            {
+                "no": 1,
+                "operationType": "Append",
+                "value": "s",
+                "charno": null
+            }
+        ],
+        "2": [
+            {
+                "no": 2,
+                "operationType": "Chop",
+                "value": null,
+                "charno": null
+            },
+            {
+                "no": 2,
+                "operationType": "Chop",
+                "value": null,
+                "charno": null
+            }
+        ]
+    }
 }
 ```
 
@@ -354,156 +276,16 @@ Where:
 Is basic info about pattern. Every pattern can have parent but if id equals parent or parent is null or empty than pattern doesn't have any parent.
 
 ```
-"conditionLists": [
-    {
-      "conditionString": "t + y + f + u + s",
-      "basechanges": {
-        "2": [
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          },
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "t + y + f",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "t + e + t + a + n + u + s",
-      "basechanges": {
-        "2": [
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          },
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "t + e + t + a + n",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "d + e + t + r + i + t + u + s",
-      "basechanges": {
-        "2": [
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          },
-          {
-            "no": 2,
-            "operationType": "Chop",
-            "value": null,
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
-    {
-      "conditionString": "d + e + t + r + i + t",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    }
-  ],
-```
-
-List of conditions. 
-
-```
- {
-      "conditionString": "t + y + f",
-      "basechanges": {
-        "1": [
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "u",
-            "charno": null
-          },
-          {
-            "no": 1,
-            "operationType": "Append",
-            "value": "s",
-            "charno": null
-          }
-        ]
-      },
-      "lemma": true
-    },
+      {
+            "conditionString": "d + e + t + r + i + t + u + s",
+            "basechanges": [
+                2
+            ],
+            "lemma": true
+        },
 ```    
 
-One condition. If end of word or the whole word is equal to given conditionString and lemma is true than word belongs to given pattern. If end of word or the whole word is equal to given conditionString and lemma is false than word can't belong to given pattern. Condition also contains map of basechanges. Key is number and value is list of basechanges. If word meets given condition than word base is changed by given basengenchanges. Condition can have more basechanges but also can have zero basechanges. If word have zero basechanges than base of word remains same.
+One condition. If end of word or the whole word is equal to given conditionString and lemma is true than word belongs to given pattern. If end of word or the whole word is equal to given conditionString and lemma is false than word can't belong to given pattern. Condition also contains list of ids of basechanges. Key is number and value is list of basechanges. If word meets given condition than word base is changed by given basengenchanges. Condition can have more basechanges but also can have zero basechanges. If word have zero basechanges than base of word remains same.
 
 ```
 {
@@ -749,4 +531,18 @@ List of allPossibleBasechanges. It has significance for form list.
 Link: **http://localhost:8080/PB138/langusta3/pattern/findall**
 Method: **GET**
 
-List of all patterns. Format of pattern is specified above.
+List of all ids of patterns.
+
+#### Find base of pattern
+
+Link: **http://localhost:8080/PB138/langusta3/pattern/patternbase/{id}**
+Method: **GET**
+
+Finds base info about pattern.
+
+#### Find all bases for all patterns
+
+Link: **http://localhost:8080/PB138/langusta3/pattern/findallbases**
+Method: **GET**
+
+Finds base info for every pattern.
