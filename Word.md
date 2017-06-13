@@ -1,3 +1,7 @@
+In order to see the result JSON, you can use a tool such as [POSTMAN](https://www.getpostman.com/), alternatively paste URLs into your favourite web browser.
+
+_Note: Make sure your tomcat container is up and running before the action._
+
 ### How many words belong to a given pattern
 _A user chooses a pattern and this url returns a list of infinitives (size of the list is the number)_
 
