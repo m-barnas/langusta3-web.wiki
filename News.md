@@ -1,4 +1,4 @@
-_11.6.2017_ 
+_11.6.2017_   
 The main functionality is implemented, web app is ready to be used.
 
 _27.5.2017_   
