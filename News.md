@@ -1,3 +1,6 @@
+_11.6.2017_ 
+The main functionality is implemented, web app is ready to be used.
+
 _27.5.2017_   
 Persistence layer is almost implemented and also complete dictionary refactoring has been done, take a look at [k1.csv](https://raw.githubusercontent.com/m-barnas/langusta3-web/master/persistence/src/main/resources/cz/fi/muni/PB138/dictionary/generated/k1.csv).
 
