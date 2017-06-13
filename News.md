@@ -1,3 +1,6 @@
+_13.6.2017_   
+The app is being tested and presented in front of the senior developers and experienced programmers tommorow, a valuable feedback is going to be given to us.
+
 _11.6.2017_   
 The main functionality is implemented, web app is ready to be used.
 
