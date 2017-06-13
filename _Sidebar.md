@@ -7,4 +7,3 @@
     * [Pattern](https://github.com/m-barnas/langusta3-web/wiki/Pattern)
     * [Word](https://github.com/m-barnas/langusta3-web/wiki/Word)
   * [Frontend](https://github.com/m-barnas/langusta3-web/wiki/Frontend)
-* [About authors](https://github.com/m-barnas/langusta3-web/wiki/About-authors)
