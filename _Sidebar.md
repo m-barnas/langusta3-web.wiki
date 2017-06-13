@@ -2,7 +2,7 @@
 * [News](https://github.com/m-barnas/langusta3-web/wiki/News)  
 * [For users](https://github.com/m-barnas/langusta3-web/wiki/For-users)  
 * [For developers](https://github.com/m-barnas/langusta3-web/wiki/For-developers)
-  * [DataSource](https://github.com/m-barnas/langusta3-web/wiki/data-source)
+  * [DataSource](https://github.com/m-barnas/langusta3-web/wiki/DataSource)
   * [Rest Api](https://github.com/m-barnas/langusta3-web/wiki/REST-API)
     * [Pattern](https://github.com/m-barnas/langusta3-web/wiki/Pattern)
     * [Word](https://github.com/m-barnas/langusta3-web/wiki/Word)
